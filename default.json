@@ -6,7 +6,7 @@
         "config:recommended",
         "github>caido/renovate-config:security"
     ],
-    "stabilityDays": 14,
+    "minimumReleaseAge": "7 days",
     "schedule": ["before 8am on Monday"],
     "labels": ["dependency"],
     "reviewersFromCodeOwners": true,
