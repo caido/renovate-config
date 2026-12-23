@@ -1,9 +1,6 @@
 {
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
     "description": "Opt-in Renovate config that auto-merges minor, patch, pin, and digest updates",
-    "extends": [
-        "github>caido/renovate-config"
-    ],
     "platformAutomerge": true,
     "packageRules": [
         {
