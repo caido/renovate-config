@@ -1,6 +1,6 @@
 {
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-    "description": "Opt-in Renovate config that auto-merges minor, patch, pin, and digest updates. GitHub merges a pin update after the required CI checks pass, because a pin update has no release timestamp. A digest update for a force-moved GitHub Actions tag can pass the 7-day release age immediately.",
+    "description": "Opt-in Renovate config that auto-merges minor, patch, pin, and digest updates. GitHub merges a pin update after the required CI checks pass. A pin update has no release timestamp, so that merge does not wait for the 7-day release age. A digest update for a force-moved GitHub Actions tag can pass the 7-day release age immediately.",
     "platformAutomerge": true,
     "packageRules": [
         {
