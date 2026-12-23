@@ -1,6 +1,6 @@
 {
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-    "description": "Opt-in Renovate config that auto-merges minor, patch, pin, and digest updates",
+    "description": "Opt-in Renovate config that auto-merges minor, patch, pin, and digest updates. A pin update with no release timestamp stays pending under the 7-day release age. A digest update for a force-moved GitHub Actions tag can pass that age immediately.",
     "platformAutomerge": true,
     "packageRules": [
         {
