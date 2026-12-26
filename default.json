@@ -1,6 +1,6 @@
 {
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-    "description": "Default Renovate config to be used for all Caido projects",
+    "description": "Default Renovate config that opens pull requests only for security updates",
     "timezone": "America/New_York",
     "extends": [
         "config:recommended",
@@ -11,5 +11,11 @@
     "labels": ["dependency"],
     "reviewersFromCodeOwners": true,
     "prConcurrentLimit": 5,
-    "prHourlyLimit": 0
+    "prHourlyLimit": 0,
+    "packageRules": [
+        {
+            "matchPackageNames": ["*"],
+            "enabled": false
+        }
+    ]
 }
