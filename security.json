@@ -2,6 +2,7 @@
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
     "description": "Security-related Renovate config",
     "vulnerabilityAlerts": {
+        "enabled": true,
         "labels": ["security"],
         "minimumReleaseAge": "7 days"
     },
